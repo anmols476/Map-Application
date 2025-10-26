@@ -1,0 +1,49 @@
+/* StAuth10244: I Anmol Singh, 000918363 certify that this material is my original work. No other person's work has been used without due acknowledgement. I have not made my work available to anyone else.StAuth10244: I John Doe, 123456 certify that this material is my original work. No other person's work has been used without due acknowledgement. I have not made my work available to anyone else.
+
+ */
+
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+#map {
+  width: 100%;
+  height: 90vh; /* map fills most of the screen */
+}
+
+.navbar {
+  margin-bottom: 10px;
+}
+
+/* Responsive layout for mobile */
+/* Slightly reduce map height for small screens */
+@media (max-width: 576px) {
+  #map {
+    height: 80vh;
+    border-radius: 8px;
+  }
+  .btn {
+    width: 100%;
+    margin-bottom: 5px;
+  }
+}
+
+/* Blue pulse for user location */
+.pulse {
+  width: 14px;
+  height: 14px;
+  background: #0d6efd;
+  border-radius: 50%;
+  box-shadow: 0 0 0 rgba(13,110,253,0.4);
+  animation: pulse 2s infinite;
+  border: 2px solid #fff;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(13,110,253,0.6); }
+  70% { box-shadow: 0 0 0 12px rgba(13,110,253,0); }
+  100% { box-shadow: 0 0 0 0 rgba(13,110,253,0); }
+}

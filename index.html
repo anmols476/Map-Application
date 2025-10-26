@@ -1,0 +1,84 @@
+<!-- StAuth10244: I Anmol Singh, 000918363 certify that this material is my original work. No other person's work has been used without due acknowledgement. I have not made my work available to anyone else.StAuth10244: I John Doe, 123456 certify that this material is my original work. No other person's work has been used without due acknowledgement. I have not made my work available to anyone else. -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hamilton Highlights</title>
+
+  <!-- Bootstrap CSS -->
+   <!--Bootstraps helps us to make our site responsive-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Your custom styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+  <h1 class="text-center mt-5">Hamilton Highlights Map</h1>
+<div class="text-center my-3">
+  <button class="btn btn-secondary mx-1" onclick="showAll()">All</button>
+  <button class="btn btn-success mx-1" onclick="filterMarkers('park')">Parks</button>
+  <button class="btn btn-primary mx-1" onclick="filterMarkers('museum')">Museums</button>
+  <button class="btn btn-info mx-1" onclick="filterMarkers('waterfall')">Waterfalls</button>
+  <button class="btn btn-warning mx-1" onclick="filterMarkers('cafe')">Cafés</button>
+  <button class="btn btn-danger mx-1" onclick="locateMe()">📍 My Location</button>
+</div>
+
+<div class="container mb-3">
+  <div class="card shadow-sm">
+    <div class="card-body">
+      <h5>Add a New Place</h5>
+      <div class="row g-2">
+        <div class="col-md-3">
+          <input id="placeName" class="form-control" placeholder="Name" required>
+        </div>
+        <div class="col-md-3">
+          <select id="placeType" class="form-select">
+            <option value="park">Park</option>
+            <option value="museum">Museum</option>
+            <option value="waterfall">Waterfall</option>
+            <option value="cafe">Café</option>
+          </select>
+        </div>
+        <div class="col-md-3">
+          <input id="placeAddress" class="form-control" placeholder="Address" required>
+        </div>
+        <div class="col-md-3">
+          <button class="btn btn-primary w-100" onclick="addNewPlace()">Add</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container mb-3">
+  <div class="card">
+    <div class="card-body">
+      <h5>Get Directions</h5>
+      <div class="row g-2">
+        <div class="col-md-8">
+          <select id="destSelect" class="form-select"></select>
+        </div>
+        <div class="col-md-4">
+          <button class="btn btn-success w-100" onclick="getDirections()">Show Directions</button>
+        </div>
+      </div>
+      <div id="directionsPanel" class="mt-3 small" style="max-height: 200px; overflow:auto"></div>
+    </div>
+  </div>
+</div>
+
+
+  <!-- Container for the map -->
+  <div id="map"></div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- hope this helps us to create a sucessful googlemap application -->
+  
+  <script src="script.js"></script>
+</body>
+</html>
